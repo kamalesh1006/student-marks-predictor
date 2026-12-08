@@ -1,2 +1,1 @@
-# student-marks-predictor
-CS-B-G05
+# student-marks-https://README.md
